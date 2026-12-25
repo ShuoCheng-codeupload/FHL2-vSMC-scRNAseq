@@ -23,7 +23,7 @@ from nine human donors (four RA donors and five PTA donors).
 
 The donor-level vSMC counts and proportions are provided in:
 
-`propeller_vSMC5_results/per_donor_SMC_counts_and_proportions.csv`
+`per_donor_SMC_counts_and_proportions.csv`
 
 This file contains cell counts and proportions for the five vSMC
 subpopulations (vSMC1–5) across all nine donors.
