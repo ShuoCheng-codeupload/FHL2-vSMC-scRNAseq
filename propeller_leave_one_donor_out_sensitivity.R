@@ -8,7 +8,7 @@ suppressPackageStartupMessages({
 })
 
 input_rds <- "Wengxingyu_9Sample_SMC1-5_20260818.Rds"
-input_count_table <- "propeller_vSMC5_results/per_donor_SMC_counts_and_proportions.csv"
+input_count_table <- "per_donor_SMC_counts_and_proportions.csv"
 output_dir <- "propeller_vSMC5_sensitivity_results"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
